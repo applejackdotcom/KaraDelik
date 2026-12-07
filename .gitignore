@@ -1,0 +1,18 @@
+# Derleme çıktıları
+build/
+*.app
+*.o
+*.dSYM/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editörler
+.vscode/
+.idea/
+*.swp
+xcuserdata/
+.swiftpm/
